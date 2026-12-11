@@ -1,0 +1,94 @@
+# JetBrains — все настройки проекта, включая подключения к БД
+.idea/
+.run/
+*.run.xml
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+*.jfm
+*.hprof
+*___jb_tmp___
+*___jb_old___
+/out/
+
+# Python — окружения, сборка и кэш
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+/build/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.hypothesis/
+.coverage
+.coverage.*
+htmlcov/
+
+# pandas и Jupyter — локальные данные и результаты
+.ipynb_checkpoints/
+.cache/
+/data/local/
+/exports/local/
+~$*.xls*
+.~lock.*#
+
+# Локальные параметры и пароли
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+.envrc
+.pgpass
+.pg_service.conf
+.my.cnf
+.pypirc
+.netrc
+
+# Файлы локальных баз и журналы транзакций
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite*-journal
+*.sqlite*-wal
+*.sqlite*-shm
+*.duckdb
+*.duckdb.wal
+/dumps/
+/backups/
+
+# Веб-разработка
+node_modules/
+.parcel-cache/
+.sass-cache/
+.vite/
+.eslintcache
+
+# ОС, логи и временные файлы
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+*.tmp
+*.swp
+*~
+
+# При необходимости раскомментируйте для локальных наборов данных
+# *.csv
+# *.xlsx
+# *.parquet
+# *.pkl
+# *.feather
