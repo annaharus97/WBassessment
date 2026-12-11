@@ -1,1 +1,30 @@
-task
+**World Bank Group**
+
+**Development Economics, Enterprise Analysis Unit**
+
+**Extended Term Consultant, Analyst, req39351 – Test&#xA0;**
+
+**General Background**
+
+The World Bank Enterprise Surveys (WBES) are nationally representative firm-level surveys of business owners and top managers. They are the Enterprise Analysis Unit's flagship product and cover more than 180 economies. The surveys provide insight into many aspects of the business environment, including access to finance, corruption, infrastructure, competition and firm performance. Standard methodology enables comparisons across economies and over time. The data is publicly available at both the economy and firm level.
+
+**About this Test**
+
+You will have two hours to complete the two tasks described below.  The tasks are deliberately ambitious, and you are not expected to finish them fully in the time available. You may use any tools or resources you find useful, and we encourage you to use AI. 
+
+This is an individual exercise. You may not work with or get help from other people.
+
+**Tasks (please complete both)**
+
+**Task 1 – Sampling Frame Construction.** Build a list of as many retail establishments in Kenya as possible. Your main output should be a spreadsheet with one row per establishment with these fields: establishment name, address, contact information (phone, email, website, etc.), GPS coordinates, source of the record, and any other relevant information. Please also submit a map showing where the establishments are. 
+
+**Task 2 – Data Analysis.** Build an AI assistant that analyzes WBES data for a country. The assistant should benchmark the country against relevant comparator countries and peer groups and produce a report of up to three pages. The report should highlight the country's main strengths and its most pressing constraints to firm growth. Please demonstrate the assistant using a country of your choice and make sure it can be rerun for other countries.
+
+**Submission**
+
+Submit one ZIP file per task containing your outputs; all the code you used to produce them; short instructions or a brief presentation explaining how your solution works and how to run it; and your AI chat history, as far as you can. Please include your name and task number in the ZIP file name.
+
+Upload the two ZIP files to the OneDrive folder shared with you by **11:00 A.M. ET today.&#x20;**&#x46;iles modified after this deadline will not be scored.
+
+1\)sampling frame, find info about companies and map possibly
+2\)country and short report
