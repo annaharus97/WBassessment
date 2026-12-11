@@ -1,0 +1,29 @@
+﻿direction,gap_income,gap_region,income_value,indicator,region_value,source_page,source_url,topic,unit,value,Rwanda (2023),Tanzania (2023)
+1,16.1,14.2,4.1,Real annual sales growth,6.0,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,performance,%,20.2,25.7,13.4
+1,6.6,8.0,9.0,Annual employment growth,7.6,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,performance,%,15.6,19.4,10.8
+1,30.6,31.3,21.6,Firms using banks for investment,20.9,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,finance,%,52.2,24.3,14.1
+1,6.5,4.9,7.2,Investment financed by banks,8.8,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,finance,%,13.7,13.0,3.6
+-1,3.0,8.0,76.9,Firms experiencing electrical outages,71.9,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,infrastructure,%,79.9,60.6,34.1
+-1,-4.8,-3.2,8.7,Outages in a typical month,7.1,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,infrastructure,count,3.9,1.8,0.7
+-1,1.7,4.4,18.7,Bribery incidence,16.0,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,corruption,%,20.4,12.3,6.9
+-1,-3.3,-4.9,6.8,Management time on regulation,8.4,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,regulation,%,3.5,5.9,13.6
+-1,15.0,14.1,55.6,Firms competing with informal firms,56.5,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,competition,%,70.6,41.4,53.1
+1,5.0,7.1,26.6,Firms introducing new products/services,24.5,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,innovation,%,31.6,68.5,14.1
+1,-1.9,-3.9,26.4,Firms offering formal training,28.4,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,workforce,%,24.5,27.4,20.0
+1,3.5,3.3,6.7,Firms exporting directly (10%+ of sales),6.9,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,trade,%,10.2,4.0,7.2
+1,7.3,4.6,15.3,Firms with female top manager,18.0,11,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,gender,%,22.6,28.1,17.5
+-1,-14.5,-13.2,30.4,Access to finance,29.1,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,15.9,28.8,39.7
+-1,-1.8,-1.6,4.3,Access to land,4.1,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,2.5,15.2,2.0
+-1,0.6,0.1,1.4,Business licenses and permits,1.9,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,2.0,2.8,7.5
+-1,-4.8,-3.0,9.0,Corruption,7.2,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,4.2,0.5,0.8
+-1,-0.6,-0.6,0.7,Courts,0.7,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,0.1,0.5,0.1
+-1,-1.7,-2.5,5.0,"Crime, theft and disorder",5.8,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,3.3,4.1,4.2
+-1,0.3,-0.4,3.1,Customs and trade regulations,3.8,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,3.4,2.5,3.4
+-1,-3.7,-4.0,10.2,Electricity,10.5,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,6.5,3.3,12.9
+-1,-0.4,-1.3,1.7,Inadequately educated workforce,2.6,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,1.3,5.2,1.1
+-1,-1.0,-1.4,1.0,Labor regulations,1.4,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,0.0,3.6,1.1
+-1,-8.6,-7.5,9.1,Political instability,8.0,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,0.5,2.2,0.0
+-1,3.3,2.6,6.6,Practices of the informal sector,7.3,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,9.9,8.7,3.4
+-1,5.1,4.5,2.8,Tax administration,3.4,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,7.9,4.1,9.4
+-1,31.4,30.5,9.8,Tax rates,10.7,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,41.2,15.5,12.8
+-1,-3.5,-2.2,4.9,Transportation,3.6,12,https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf,obstacle,%,1.4,2.8,1.4

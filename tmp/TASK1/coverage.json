@@ -1,0 +1,14 @@
+{
+  "retrieved_utc": "2026-12-11T15:12:33.939830+00:00",
+  "mode": "Geofabrik PBF",
+  "metrics": {
+    "Raw records": 12019,
+    "Duplicates merged": 17,
+    "Final rows": 12002,
+    "Nonblank establishment_name": 10621,
+    "Nonblank address": 3275,
+    "Nonblank phone": 405,
+    "Nonblank email": 72,
+    "Nonblank website": 244
+  }
+}

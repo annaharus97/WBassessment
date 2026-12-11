@@ -1,0 +1,905 @@
+{
+  "country": "Uganda",
+  "year": 2025,
+  "region": "Sub-Saharan Africa",
+  "income_group": "Low income",
+  "peer_years": {
+    "Rwanda": 2023,
+    "Tanzania": 2023
+  },
+  "metrics": [
+    {
+      "indicator": "Real annual sales growth",
+      "topic": "performance",
+      "unit": "%",
+      "direction": 1,
+      "value": 20.2,
+      "region_value": 6.0,
+      "income_value": 4.1,
+      "peers": {
+        "Rwanda": 25.7,
+        "Tanzania": 13.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 14.2,
+      "gap_income": 16.1
+    },
+    {
+      "indicator": "Annual employment growth",
+      "topic": "performance",
+      "unit": "%",
+      "direction": 1,
+      "value": 15.6,
+      "region_value": 7.6,
+      "income_value": 9.0,
+      "peers": {
+        "Rwanda": 19.4,
+        "Tanzania": 10.8
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 8.0,
+      "gap_income": 6.6
+    },
+    {
+      "indicator": "Firms using banks for investment",
+      "topic": "finance",
+      "unit": "%",
+      "direction": 1,
+      "value": 52.2,
+      "region_value": 20.9,
+      "income_value": 21.6,
+      "peers": {
+        "Rwanda": 24.3,
+        "Tanzania": 14.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 31.3,
+      "gap_income": 30.6
+    },
+    {
+      "indicator": "Investment financed by banks",
+      "topic": "finance",
+      "unit": "%",
+      "direction": 1,
+      "value": 13.7,
+      "region_value": 8.8,
+      "income_value": 7.2,
+      "peers": {
+        "Rwanda": 13.0,
+        "Tanzania": 3.6
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 4.9,
+      "gap_income": 6.5
+    },
+    {
+      "indicator": "Firms experiencing electrical outages",
+      "topic": "infrastructure",
+      "unit": "%",
+      "direction": -1,
+      "value": 79.9,
+      "region_value": 71.9,
+      "income_value": 76.9,
+      "peers": {
+        "Rwanda": 60.6,
+        "Tanzania": 34.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 8.0,
+      "gap_income": 3.0
+    },
+    {
+      "indicator": "Outages in a typical month",
+      "topic": "infrastructure",
+      "unit": "count",
+      "direction": -1,
+      "value": 3.9,
+      "region_value": 7.1,
+      "income_value": 8.7,
+      "peers": {
+        "Rwanda": 1.8,
+        "Tanzania": 0.7
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": -3.2,
+      "gap_income": -4.8
+    },
+    {
+      "indicator": "Bribery incidence",
+      "topic": "corruption",
+      "unit": "%",
+      "direction": -1,
+      "value": 20.4,
+      "region_value": 16.0,
+      "income_value": 18.7,
+      "peers": {
+        "Rwanda": 12.3,
+        "Tanzania": 6.9
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 4.4,
+      "gap_income": 1.7
+    },
+    {
+      "indicator": "Management time on regulation",
+      "topic": "regulation",
+      "unit": "%",
+      "direction": -1,
+      "value": 3.5,
+      "region_value": 8.4,
+      "income_value": 6.8,
+      "peers": {
+        "Rwanda": 5.9,
+        "Tanzania": 13.6
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -4.9,
+      "gap_income": -3.3
+    },
+    {
+      "indicator": "Firms competing with informal firms",
+      "topic": "competition",
+      "unit": "%",
+      "direction": -1,
+      "value": 70.6,
+      "region_value": 56.5,
+      "income_value": 55.6,
+      "peers": {
+        "Rwanda": 41.4,
+        "Tanzania": 53.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 14.1,
+      "gap_income": 15.0
+    },
+    {
+      "indicator": "Firms introducing new products/services",
+      "topic": "innovation",
+      "unit": "%",
+      "direction": 1,
+      "value": 31.6,
+      "region_value": 24.5,
+      "income_value": 26.6,
+      "peers": {
+        "Rwanda": 68.5,
+        "Tanzania": 14.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 7.1,
+      "gap_income": 5.0
+    },
+    {
+      "indicator": "Firms offering formal training",
+      "topic": "workforce",
+      "unit": "%",
+      "direction": 1,
+      "value": 24.5,
+      "region_value": 28.4,
+      "income_value": 26.4,
+      "peers": {
+        "Rwanda": 27.4,
+        "Tanzania": 20.0
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": -3.9,
+      "gap_income": -1.9
+    },
+    {
+      "indicator": "Firms exporting directly (10%+ of sales)",
+      "topic": "trade",
+      "unit": "%",
+      "direction": 1,
+      "value": 10.2,
+      "region_value": 6.9,
+      "income_value": 6.7,
+      "peers": {
+        "Rwanda": 4.0,
+        "Tanzania": 7.2
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 3.3,
+      "gap_income": 3.5
+    },
+    {
+      "indicator": "Firms with female top manager",
+      "topic": "gender",
+      "unit": "%",
+      "direction": 1,
+      "value": 22.6,
+      "region_value": 18.0,
+      "income_value": 15.3,
+      "peers": {
+        "Rwanda": 28.1,
+        "Tanzania": 17.5
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 4.6,
+      "gap_income": 7.3
+    },
+    {
+      "indicator": "Access to finance",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 15.9,
+      "region_value": 29.1,
+      "income_value": 30.4,
+      "peers": {
+        "Rwanda": 28.8,
+        "Tanzania": 39.7
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -13.2,
+      "gap_income": -14.5
+    },
+    {
+      "indicator": "Access to land",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 2.5,
+      "region_value": 4.1,
+      "income_value": 4.3,
+      "peers": {
+        "Rwanda": 15.2,
+        "Tanzania": 2.0
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -1.6,
+      "gap_income": -1.8
+    },
+    {
+      "indicator": "Business licenses and permits",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 2.0,
+      "region_value": 1.9,
+      "income_value": 1.4,
+      "peers": {
+        "Rwanda": 2.8,
+        "Tanzania": 7.5
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 0.1,
+      "gap_income": 0.6
+    },
+    {
+      "indicator": "Corruption",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 4.2,
+      "region_value": 7.2,
+      "income_value": 9.0,
+      "peers": {
+        "Rwanda": 0.5,
+        "Tanzania": 0.8
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -3.0,
+      "gap_income": -4.8
+    },
+    {
+      "indicator": "Courts",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 0.1,
+      "region_value": 0.7,
+      "income_value": 0.7,
+      "peers": {
+        "Rwanda": 0.5,
+        "Tanzania": 0.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -0.6,
+      "gap_income": -0.6
+    },
+    {
+      "indicator": "Crime, theft and disorder",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 3.3,
+      "region_value": 5.8,
+      "income_value": 5.0,
+      "peers": {
+        "Rwanda": 4.1,
+        "Tanzania": 4.2
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -2.5,
+      "gap_income": -1.7
+    },
+    {
+      "indicator": "Customs and trade regulations",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 3.4,
+      "region_value": 3.8,
+      "income_value": 3.1,
+      "peers": {
+        "Rwanda": 2.5,
+        "Tanzania": 3.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -0.4,
+      "gap_income": 0.3
+    },
+    {
+      "indicator": "Electricity",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 6.5,
+      "region_value": 10.5,
+      "income_value": 10.2,
+      "peers": {
+        "Rwanda": 3.3,
+        "Tanzania": 12.9
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -4.0,
+      "gap_income": -3.7
+    },
+    {
+      "indicator": "Inadequately educated workforce",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 1.3,
+      "region_value": 2.6,
+      "income_value": 1.7,
+      "peers": {
+        "Rwanda": 5.2,
+        "Tanzania": 1.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -1.3,
+      "gap_income": -0.4
+    },
+    {
+      "indicator": "Labor regulations",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 0.0,
+      "region_value": 1.4,
+      "income_value": 1.0,
+      "peers": {
+        "Rwanda": 3.6,
+        "Tanzania": 1.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -1.4,
+      "gap_income": -1.0
+    },
+    {
+      "indicator": "Political instability",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 0.5,
+      "region_value": 8.0,
+      "income_value": 9.1,
+      "peers": {
+        "Rwanda": 2.2,
+        "Tanzania": 0.0
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -7.5,
+      "gap_income": -8.6
+    },
+    {
+      "indicator": "Practices of the informal sector",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 9.9,
+      "region_value": 7.3,
+      "income_value": 6.6,
+      "peers": {
+        "Rwanda": 8.7,
+        "Tanzania": 3.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 2.6,
+      "gap_income": 3.3
+    },
+    {
+      "indicator": "Tax administration",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 7.9,
+      "region_value": 3.4,
+      "income_value": 2.8,
+      "peers": {
+        "Rwanda": 4.1,
+        "Tanzania": 9.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 4.5,
+      "gap_income": 5.1
+    },
+    {
+      "indicator": "Tax rates",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 41.2,
+      "region_value": 10.7,
+      "income_value": 9.8,
+      "peers": {
+        "Rwanda": 15.5,
+        "Tanzania": 12.8
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 30.5,
+      "gap_income": 31.4
+    },
+    {
+      "indicator": "Transportation",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 1.4,
+      "region_value": 3.6,
+      "income_value": 4.9,
+      "peers": {
+        "Rwanda": 2.8,
+        "Tanzania": 1.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -2.2,
+      "gap_income": -3.5
+    }
+  ],
+  "data_mode": "Bundled WBES country-profile snapshot",
+  "group_method": "Official regional and income group estimates printed in the target WBES country profile.",
+  "strengths": [
+    {
+      "indicator": "Firms using banks for investment",
+      "topic": "finance",
+      "unit": "%",
+      "direction": 1,
+      "value": 52.2,
+      "region_value": 20.9,
+      "income_value": 21.6,
+      "peers": {
+        "Rwanda": 24.3,
+        "Tanzania": 14.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 31.3,
+      "gap_income": 30.6
+    },
+    {
+      "indicator": "Real annual sales growth",
+      "topic": "performance",
+      "unit": "%",
+      "direction": 1,
+      "value": 20.2,
+      "region_value": 6.0,
+      "income_value": 4.1,
+      "peers": {
+        "Rwanda": 25.7,
+        "Tanzania": 13.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 14.2,
+      "gap_income": 16.1
+    },
+    {
+      "indicator": "Annual employment growth",
+      "topic": "performance",
+      "unit": "%",
+      "direction": 1,
+      "value": 15.6,
+      "region_value": 7.6,
+      "income_value": 9.0,
+      "peers": {
+        "Rwanda": 19.4,
+        "Tanzania": 10.8
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 8.0,
+      "gap_income": 6.6
+    },
+    {
+      "indicator": "Firms introducing new products/services",
+      "topic": "innovation",
+      "unit": "%",
+      "direction": 1,
+      "value": 31.6,
+      "region_value": 24.5,
+      "income_value": 26.6,
+      "peers": {
+        "Rwanda": 68.5,
+        "Tanzania": 14.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 7.1,
+      "gap_income": 5.0
+    },
+    {
+      "indicator": "Investment financed by banks",
+      "topic": "finance",
+      "unit": "%",
+      "direction": 1,
+      "value": 13.7,
+      "region_value": 8.8,
+      "income_value": 7.2,
+      "peers": {
+        "Rwanda": 13.0,
+        "Tanzania": 3.6
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 4.9,
+      "gap_income": 6.5
+    }
+  ],
+  "weaknesses": [
+    {
+      "indicator": "Firms competing with informal firms",
+      "topic": "competition",
+      "unit": "%",
+      "direction": -1,
+      "value": 70.6,
+      "region_value": 56.5,
+      "income_value": 55.6,
+      "peers": {
+        "Rwanda": 41.4,
+        "Tanzania": 53.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 14.1,
+      "gap_income": 15.0
+    },
+    {
+      "indicator": "Firms experiencing electrical outages",
+      "topic": "infrastructure",
+      "unit": "%",
+      "direction": -1,
+      "value": 79.9,
+      "region_value": 71.9,
+      "income_value": 76.9,
+      "peers": {
+        "Rwanda": 60.6,
+        "Tanzania": 34.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": 8.0,
+      "gap_income": 3.0
+    },
+    {
+      "indicator": "Bribery incidence",
+      "topic": "corruption",
+      "unit": "%",
+      "direction": -1,
+      "value": 20.4,
+      "region_value": 16.0,
+      "income_value": 18.7,
+      "peers": {
+        "Rwanda": 12.3,
+        "Tanzania": 6.9
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 4.4,
+      "gap_income": 1.7
+    },
+    {
+      "indicator": "Firms offering formal training",
+      "topic": "workforce",
+      "unit": "%",
+      "direction": 1,
+      "value": 24.5,
+      "region_value": 28.4,
+      "income_value": 26.4,
+      "peers": {
+        "Rwanda": 27.4,
+        "Tanzania": 20.0
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "11",
+      "gap_region": -3.9,
+      "gap_income": -1.9
+    }
+  ],
+  "obstacles": [
+    {
+      "indicator": "Tax rates",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 41.2,
+      "region_value": 10.7,
+      "income_value": 9.8,
+      "peers": {
+        "Rwanda": 15.5,
+        "Tanzania": 12.8
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 30.5,
+      "gap_income": 31.4
+    },
+    {
+      "indicator": "Access to finance",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 15.9,
+      "region_value": 29.1,
+      "income_value": 30.4,
+      "peers": {
+        "Rwanda": 28.8,
+        "Tanzania": 39.7
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -13.2,
+      "gap_income": -14.5
+    },
+    {
+      "indicator": "Practices of the informal sector",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 9.9,
+      "region_value": 7.3,
+      "income_value": 6.6,
+      "peers": {
+        "Rwanda": 8.7,
+        "Tanzania": 3.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 2.6,
+      "gap_income": 3.3
+    },
+    {
+      "indicator": "Tax administration",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 7.9,
+      "region_value": 3.4,
+      "income_value": 2.8,
+      "peers": {
+        "Rwanda": 4.1,
+        "Tanzania": 9.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 4.5,
+      "gap_income": 5.1
+    },
+    {
+      "indicator": "Electricity",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 6.5,
+      "region_value": 10.5,
+      "income_value": 10.2,
+      "peers": {
+        "Rwanda": 3.3,
+        "Tanzania": 12.9
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -4.0,
+      "gap_income": -3.7
+    },
+    {
+      "indicator": "Corruption",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 4.2,
+      "region_value": 7.2,
+      "income_value": 9.0,
+      "peers": {
+        "Rwanda": 0.5,
+        "Tanzania": 0.8
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -3.0,
+      "gap_income": -4.8
+    },
+    {
+      "indicator": "Customs and trade regulations",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 3.4,
+      "region_value": 3.8,
+      "income_value": 3.1,
+      "peers": {
+        "Rwanda": 2.5,
+        "Tanzania": 3.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -0.4,
+      "gap_income": 0.3
+    },
+    {
+      "indicator": "Crime, theft and disorder",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 3.3,
+      "region_value": 5.8,
+      "income_value": 5.0,
+      "peers": {
+        "Rwanda": 4.1,
+        "Tanzania": 4.2
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -2.5,
+      "gap_income": -1.7
+    },
+    {
+      "indicator": "Access to land",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 2.5,
+      "region_value": 4.1,
+      "income_value": 4.3,
+      "peers": {
+        "Rwanda": 15.2,
+        "Tanzania": 2.0
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -1.6,
+      "gap_income": -1.8
+    },
+    {
+      "indicator": "Business licenses and permits",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 2.0,
+      "region_value": 1.9,
+      "income_value": 1.4,
+      "peers": {
+        "Rwanda": 2.8,
+        "Tanzania": 7.5
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": 0.1,
+      "gap_income": 0.6
+    },
+    {
+      "indicator": "Transportation",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 1.4,
+      "region_value": 3.6,
+      "income_value": 4.9,
+      "peers": {
+        "Rwanda": 2.8,
+        "Tanzania": 1.4
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -2.2,
+      "gap_income": -3.5
+    },
+    {
+      "indicator": "Inadequately educated workforce",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 1.3,
+      "region_value": 2.6,
+      "income_value": 1.7,
+      "peers": {
+        "Rwanda": 5.2,
+        "Tanzania": 1.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -1.3,
+      "gap_income": -0.4
+    },
+    {
+      "indicator": "Political instability",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 0.5,
+      "region_value": 8.0,
+      "income_value": 9.1,
+      "peers": {
+        "Rwanda": 2.2,
+        "Tanzania": 0.0
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -7.5,
+      "gap_income": -8.6
+    },
+    {
+      "indicator": "Courts",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 0.1,
+      "region_value": 0.7,
+      "income_value": 0.7,
+      "peers": {
+        "Rwanda": 0.5,
+        "Tanzania": 0.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -0.6,
+      "gap_income": -0.6
+    },
+    {
+      "indicator": "Labor regulations",
+      "topic": "obstacle",
+      "unit": "%",
+      "direction": -1,
+      "value": 0.0,
+      "region_value": 1.4,
+      "income_value": 1.0,
+      "peers": {
+        "Rwanda": 3.6,
+        "Tanzania": 1.1
+      },
+      "source_url": "https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Uganda-2025.pdf",
+      "source_page": "12",
+      "gap_region": -1.4,
+      "gap_income": -1.0
+    }
+  ],
+  "retrieved_utc": "2026-12-11T15:29:50.755096+00:00"
+}

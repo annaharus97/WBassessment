@@ -1,0 +1,4 @@
+osmium
+xlsxwriter
+folium
+matplotlib
